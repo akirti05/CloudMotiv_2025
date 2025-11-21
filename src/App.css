@@ -1,0 +1,105 @@
+/* LAYOUT */
+.container {
+  display: flex;
+  height: 100vh;
+  background: #121212;
+  color: #e6e6e6;
+  font-family: "Inter", sans-serif;
+}
+
+/* LEFT PANEL */
+.pdf-container {
+  flex: 1;
+  background: #181818;
+  padding: 25px;
+  overflow-y: auto;
+  border-right: 1px solid #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.pdf-page-wrapper {
+  position: relative;
+  width: 900px;
+}
+
+.react-pdf__Page__canvas {
+  width: 900px !important;
+  height: auto !important;
+  display: block;
+}
+
+/* ------------------------------ */
+/* ⭐ WORKING TEXT-LAYER HIGHLIGHT ⭐ */
+/* ------------------------------ */
+
+.react-pdf__Page__textContent {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 900px !important;
+  pointer-events: none;
+  transform: none !important;
+}
+
+.react-pdf__Page__textContent span {
+  opacity: 0 !important;
+}
+
+.pdf-highlight {
+  opacity: 1 !important;
+  color: black !important;
+  background: yellow !important;
+  font-weight: 700;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* Hide PDF link layers */
+.react-pdf__Page__annotations {
+  display: none !important;
+}
+
+/* RIGHT TEXT PANEL */
+.text-container {
+  width: 40%;
+  background: #1f1f1f;
+  padding: 32px 40px;
+  overflow-y: auto;
+}
+
+.text-container h2 {
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.text-container p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #ccc;
+}
+
+.page-link {
+  color: #4aa3ff;
+  font-weight: 700;
+}
+
+.ref-click {
+  color: #ff9a1f;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.support {
+  margin-top: 12px;
+  color: #ccc;
+  font-size: 15px;
+}
+
+.ref-orange {
+  color: #ff9a1f;
+  font-weight: 700;
+}
